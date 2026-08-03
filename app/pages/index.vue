@@ -78,7 +78,7 @@ useSeoMeta({ title: 'One post, many forums' })
               </div>
             </article>
 
-            <article class="tool-card">
+            <article class="tool-card tool-card--wiki">
               <span class="tool-number">02</span>
               <h3>{{ page.wiki.title }}</h3>
               <p>{{ page.wiki.description }}</p>

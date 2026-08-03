@@ -135,7 +135,9 @@ p { line-height: 1.75; }
 .tool-card--wide .tool-number { margin-bottom: 30px; }
 .screen-frame { padding: 10px; border-radius: 18px; background: #e1eadc; box-shadow: 0 24px 45px rgba(20, 58, 39, .17); transform: rotate(1.5deg) translateY(20px); }
 .screen-frame img { width: 100%; border-radius: 11px; }
+.tool-card--wiki { display: flex; flex-direction: column; }
 .mini-shot { position: absolute; right: -15px; bottom: -20px; width: 78%; padding: 8px; border-radius: 16px 0 0 0; background: #dfe9d9; box-shadow: -8px -10px 34px rgba(20, 58, 39, .12); transform: rotate(-2deg); }
+.tool-card--wiki .mini-shot { position: relative; right: auto; bottom: auto; width: calc(100% + 30px); margin: 32px -15px -20px auto; flex: none; }
 .mini-shot img { border-radius: 9px 0 0 0; }
 .tool-card--green { color: white; background: var(--forest-900); }
 .tool-card--green p { color: #c7d9ce; }
@@ -238,7 +240,7 @@ p { line-height: 1.75; }
   .tool-card, .tool-card--wide { min-height: 410px; grid-column: auto; padding: 28px; }
   .tool-card--wide { display: block; }
   .screen-frame { margin-top: 40px; transform: rotate(1.5deg); }
-  .mini-shot { width: 86%; }
+  .tool-card--wiki .mini-shot { width: calc(100% + 30px); }
   .calendar-mark { right: 24px; bottom: 25px; width: 135px; height: 135px; }
   .plugin-card { display: block; padding: 32px; }
   .plugin-card__mark { margin-bottom: 36px; }
